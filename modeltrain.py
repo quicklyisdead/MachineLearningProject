@@ -45,11 +45,11 @@ for name, model in candidates.items():
     results[name] = (model, f1)
     print(f"{name:15s} | Val Accuracy: {acc:.4f} | Val F1: {f1:.4f}")
 
-# Pick winner based on validation F1-score
+#Best performing
 best_name = max(results, key=lambda k: results[k][1])
 winner_model = results[best_name][0]
 
-# Single final check on the untouched test set
+
 test_preds = winner_model.predict(X_test)
 print(f"\nWinner: {best_name}")
 print(f"Final Test Accuracy: {accuracy_score(y_test, test_preds):.4f}")
