@@ -1,1 +1,3 @@
-+ usun row ktory maja Nan target.
+- Cross-validation
+- NN (PyTorch)
+- try Lasso regression to extract features
